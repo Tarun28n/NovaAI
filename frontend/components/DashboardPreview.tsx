@@ -1,43 +1,62 @@
-"use client";
-
-import { motion } from "framer-motion";
-
-export default function VideoShowcase() {
+export default function Dashboard() {
   return (
-    <section className="mx-auto max-w-7xl px-8 py-24">
+    <main className="min-h-screen bg-[#050816] text-white">
+      <div className="mx-auto max-w-7xl px-8 py-16">
 
-      <motion.div
-        initial={{ opacity: 0, y: 70 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
-        transition={{ duration: 0.8 }}
-      >
+        <h1 className="text-5xl font-bold">
+          Dashboard
+        </h1>
 
-        <h2 className="mb-6 text-center text-5xl font-black">
-          AI Video Generation
-        </h2>
-
-        <p className="mx-auto mb-14 max-w-3xl text-center text-gray-400">
-          Generate cinematic AI videos with realistic motion,
-          camera movement, physics simulation and ultra realistic rendering.
+        <p className="mt-3 text-gray-400">
+          Welcome to NovaAI Workspace
         </p>
 
-        <div className="overflow-hidden rounded-3xl border border-white/10 bg-white/5">
+        <div className="mt-10 grid gap-8 lg:grid-cols-3">
 
-          <video
-            autoPlay
-            muted
-            loop
-            playsInline
-            className="aspect-video w-full object-cover"
-          >
-            <source src="/demo.mp4" type="video/mp4" />
-          </video>
+          <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
+            <h2 className="text-2xl font-bold">
+              AI Images
+            </h2>
+
+            <p className="mt-2 text-gray-400">
+              Generate stunning AI images.
+            </p>
+
+            <button className="mt-6 rounded-xl bg-cyan-500 px-6 py-3 font-semibold hover:bg-cyan-400">
+              Open
+            </button>
+          </div>
+
+          <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
+            <h2 className="text-2xl font-bold">
+              AI Videos
+            </h2>
+
+            <p className="mt-2 text-gray-400">
+              Create cinematic AI videos.
+            </p>
+
+            <button className="mt-6 rounded-xl bg-cyan-500 px-6 py-3 font-semibold hover:bg-cyan-400">
+              Open
+            </button>
+          </div>
+
+          <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
+            <h2 className="text-2xl font-bold">
+              History
+            </h2>
+
+            <p className="mt-2 text-gray-400">
+              View all generated content.
+            </p>
+
+            <button className="mt-6 rounded-xl bg-cyan-500 px-6 py-3 font-semibold hover:bg-cyan-400">
+              Open
+            </button>
+          </div>
 
         </div>
-
-      </motion.div>
-
-    </section>
+      </div>
+    </main>
   );
 }
